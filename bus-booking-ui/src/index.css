@@ -1,0 +1,217 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  min-width: 1200px;
+}
+
+/* Search */
+.search-bar {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  background: white;
+  width: 1100px;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+.search-btn {
+  background: #d84e55;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+}
+
+/* Layout */
+.main-layout {
+  display: flex;
+  width: 1100px;
+  margin: auto;
+  gap: 15px;
+}
+
+.filters {
+  width: 250px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.filter-item {
+  padding: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filter-item:hover {
+  background: #f0f0f0;
+}
+
+.filter-item.active {
+  background: #d84e55;
+  color: white;
+  border-color: #d84e55;
+}
+
+/* Bus Card */
+.bus-card {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.timings {
+  display: flex;
+  gap: 10px;
+}
+
+.time-chip {
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.time-chip:hover {
+  background: #e3f2fd;
+}
+
+.time-chip.selected {
+  background: #2196f3;
+  color: white;
+}
+
+/* Seats */
+.seat-layout {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.deck {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  gap: 15px;
+}
+
+.seat {
+  width: 60px;
+  height: 35px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seat.available {
+  background: #e0f2f1;
+  cursor: pointer;
+}
+
+.seat.sold {
+  background: #eee;
+}
+
+.seat.selected {
+  background: #4caf50;
+  color: white;
+}
+
+/* Meal */
+.meal-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.meal-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.meal-card.selected {
+  background: #e8f5e9;
+}
+
+/* Buttons */
+.view-seat-btn,
+.next-btn {
+  background: #d84e55;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+}
+
+/* Confirmation */
+.success {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+/* Search bar inputs */
+.search-bar input {
+  padding: 10px;
+  width: 220px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.search-bar input:hover {
+  border-color: #999;
+}
+
+/* Focus (when typing) */
+.search-bar input:focus {
+  outline: none;
+  border-color: #d84e55;
+  box-shadow: 0 0 0 2px rgba(216, 78, 85, 0.15);
+}
+
+/* Search button */
+.search-btn {
+  background: #d84e55;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+/* Button hover */
+.search-btn:hover {
+  background: #c13f45;
+}
+
+/* Button click (press) */
+.search-btn:active {
+  transform: scale(0.96);
+}
+.success {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 700px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.success-details p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
